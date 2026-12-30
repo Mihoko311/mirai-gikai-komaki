@@ -10,5 +10,5 @@ export const HERO_IMAGE_PATH = "/images/hero-komaki.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
   "乙川と小牧城、桜を望む小牧市らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-23";
-export const NEXT_UPDATE = "2026-12-30";
+export const LAST_UPDATED = "2026-12-30";
+export const NEXT_UPDATE = "2027-01-06";

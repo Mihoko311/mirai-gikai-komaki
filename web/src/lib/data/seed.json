@@ -42,7 +42,7 @@
       "status": "held",
       "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
       "sort_order": 4,
-      "summary": "2026年8月25日〜10月5日開催。議案42件と請願2件の計44件を収録しました。令和7年度決算は全件認定され、否決・不認定はありませんでした。一般会計・国民健康保険事業・後期高齢者医療・下水道事業の決算など7件は賛成多数で意見が分かれました。請願は定数改善計画・義務教育費国庫負担を求める1件が採択され、東部地区の学校再編計画の延期を求める1件は不採択となりました。会期中に議長が交代し、新議長は加藤晶子議員、副議長は小沢国大議員となりました。一般質問は20名・33項目で、答弁要旨は議会だよりNo.216掲載済みですが目視転記待ちです。"
+      "summary": "2026年8月25日〜10月5日開催。議案42件と請願2件の計44件を収録しました。令和7年度決算は全件認定され、否決・不認定はありませんでした。一般会計・国民健康保険事業・後期高齢者医療・下水道事業の決算など7件は賛成多数で意見が分かれました。請願は定数改善計画・義務教育費国庫負担を求める1件が採択され、東部地区の学校再編計画の延期を求める1件は不採択となりました。会期中に議長が交代し、新議長は加藤晶子議員、副議長は小沢国大議員となりました。一般質問は20名・33項目で、答弁要旨は議会だよりNo.216から目視転記して掲載しています（各議員の主な質問項目分）。"
     },
     {
       "id": "r8-dec",
@@ -61,10 +61,10 @@
       "kind": "臨時会",
       "starts_on": "2026-12-24",
       "ends_on": "2026-12-24",
-      "status": "scheduled",
+      "status": "held",
       "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53320.html",
       "sort_order": 6,
-      "summary": "2026年12月24日開催予定の臨時会です。提出予定議案1件（米野小学校改築工事の建築工事請負変更契約）を収録しています。結果は公式サイトで未公表です。"
+      "summary": "2026年12月24日開催。議案1件（米野小学校改築工事の建築工事請負変更契約）を収録し、全員一致で可決となりました。一般質問はありません。"
     },
     {
       "id": "r9-mar",
@@ -1240,7 +1240,7 @@
       "number_label": "議案第157号",
       "kind": "議案",
       "title": "小牧市立米野小学校改築工事のうち建築工事請負変更契約の締結について",
-      "result": "結果は公式サイトで未公表",
+      "result": "可決（全員一致）",
       "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53320.html",
       "source_is_pdf": false,
       "sort_order": 1
@@ -1985,9 +1985,149 @@
     {
       "bill_id": "komaki-r8-dec-extra-01",
       "level": "normal",
-      "summary": "「小牧市立米野小学校改築工事のうち建築工事請負変更契約の締結について」（議案第157号）は2026年12月24日開催予定の臨時会の提出予定議案です。結果は公式サイトで未公表です。公式資料（小牧市議会公式サイトの提出議案一覧表）に基づきます。",
-      "body": "「小牧市立米野小学校改築工事のうち建築工事請負変更契約の締結について」（議案第157号）は2026年12月24日開催予定の臨時会の提出予定議案です。結果は公式サイトで未公表です。公式資料（小牧市議会公式サイトの提出議案一覧表）に基づきます。",
+      "summary": "「小牧市立米野小学校改築工事のうち建築工事請負変更契約の締結について」（議案第157号）は、2026年12月24日に可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表）に基づきます。",
+      "body": "「小牧市立米野小学校改築工事のうち建築工事請負変更契約の締結について」（議案第157号）は、2026年12月24日に可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表）に基づきます。",
       "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53320.html"
+    },
+    {
+      "bill_id": "komaki-r8-jun-01",
+      "level": "detailed",
+      "summary": "「小牧市行政手続条例の一部を改正する条例の制定について」（議案第54号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "公示の方法による聴聞の通知について、公示事項を不特定多数が閲覧できる状態に置くとともに、書面を市の掲示場に掲示するか、市の事務所の電子計算機の映像面に表示したものの閲覧ができる状態に置く措置によって行うこととする条例改正。公布の日から施行。可決（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-02",
+      "level": "detailed",
+      "summary": "「小牧市市税条例の一部を改正する条例の制定について」（議案第55号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "個人市民税では、公的年金等受給者の扶養親族等申告書の提出義務、特定一般用医薬品等購入費の医療費控除特例の適用期限撤廃、住宅ローン控除の対象居住年を令和12年まで延長、優良住宅地造成等の長期譲渡所得特例の適用除外区域、特定暗号資産の譲渡所得への分離課税（税率100分の3）を定める。固定資産税の免税点は家屋30万円・償却資産180万円に引き上げる。施行は原則令和9年1月1日。賛成21・反対3（議長不参加）で可決し、意見が分かれた。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-03",
+      "level": "detailed",
+      "summary": "「小牧市廃棄物の減量化、資源化及び適正処理に関する条例の一部を改正する条例の制定について」（議案第56号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "市が収集する一般廃棄物に、処分に特別な処理を要する「特定ごみ」を追加し、その収集・運搬・処分の手数料を1個につき1,050円とする条例改正。一部の規定を除き令和8年7月1日から施行。可決（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-04",
+      "level": "detailed",
+      "summary": "「小牧市沿道区域の指定の基準を定める条例の制定について」（議案第57号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "市道に接続する区域の工作物等が市道の構造に及ぼす損害や交通に及ぼす危険を防止するため、市道の沿道区域の指定の基準を定める条例の制定。公布の日から施行。可決（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-05",
+      "level": "detailed",
+      "summary": "「水槽車の取得について」（議案第58号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "水槽車1台を76,670,000円で取得するもの。契約の相手方は株式会社モリタ名古屋支店、契約の方法は指名競争入札。可決（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-06",
+      "level": "detailed",
+      "summary": "「高規格救急自動車の取得について」（議案第59号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "高規格救急自動車1台を32,010,000円で取得するもの。契約の相手方は日産愛知販売株式会社、契約の方法は指名競争入札。可決（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-07",
+      "level": "detailed",
+      "summary": "「蒸気回転釜の取得について」（議案第60号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "蒸気回転釜5台を23,320,000円で取得するもの。契約の相手方は株式会社中西製作所名古屋支店、契約の方法は指名競争入札。可決（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-08",
+      "level": "detailed",
+      "summary": "「専決処分の承認について（議会だよりでは市税条例の一部を改正する条例の制定）」（議案第61号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "小牧市市税条例の一部改正の専決処分の承認。肉用牛売却の事業所得特例や優良住宅地造成等の長期譲渡所得特例の適用期限延長、再生可能エネルギー発電設備の固定資産税課税標準特例、バリアフリー改修家屋の固定資産税・都市計画税減額、軽自動車税の環境性能割廃止等。令和8年4月1日から施行。承認（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-09",
+      "level": "detailed",
+      "summary": "「専決処分の承認について（議会だよりでは国民健康保険税条例等の一部を改正する条例の制定）」（議案第62号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "小牧市国民健康保険税条例等の一部改正の専決処分の承認。基礎課税額の課税限度額を67万円に引き上げ、均等割・平等割減額の所得基準を改め、子ども・子育て支援納付金課税額（課税限度額3万円等）を追加する。令和8年4月1日から施行。承認（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-10",
+      "level": "detailed",
+      "summary": "「令和8年度小牧市一般会計補正予算（第1号）」（議案第63号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "一般会計補正予算（第1号）。補正額219,712千円で、補正後の総額は72,899,712千円。歳出はラピオ設備修繕負担金（多世代交流プラザ112,791千円・市営駐車場76,176千円・ラピオ財産管理20,670千円）、庁舎修繕料5,500千円、アジア・アジアパラ競技大会関連事業4,575千円等。繰越明許費と地方債（多世代交流プラザ管理事業債76,900千円・都市整備事業債65,900千円）の補正を含む。可決（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-11",
+      "level": "detailed",
+      "summary": "「小牧市農業委員会委員の任命について」（議案第64号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "農業委員会委員石田昭代氏の任期満了（令和8年7月19日）に伴い、後任者に同氏を任命する人事案。2026年6月1日に同意（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-12",
+      "level": "detailed",
+      "summary": "「小牧市農業委員会委員の任命について」（議案第65号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "農業委員会委員伊藤茂之氏の任期満了（令和8年7月19日）に伴い、後任者に同氏を任命する人事案。2026年6月1日に同意（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-13",
+      "level": "detailed",
+      "summary": "「小牧市農業委員会委員の任命について」（議案第66号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "農業委員会委員伊藤初美氏の任期満了（令和8年7月19日）に伴い、後任者に同氏を任命する人事案。2026年6月1日に同意（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-14",
+      "level": "detailed",
+      "summary": "「小牧市農業委員会委員の任命について」（議案第67号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "農業委員会委員落合茂光氏の任期満了（令和8年7月19日）に伴い、後任者に同氏を任命する人事案。2026年6月1日に同意（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-15",
+      "level": "detailed",
+      "summary": "「小牧市農業委員会委員の任命について」（議案第68号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "農業委員会委員川橋宗之氏の任期満了（令和8年7月19日）に伴い、後任者に同氏を任命する人事案。2026年6月1日に同意（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-16",
+      "level": "detailed",
+      "summary": "「小牧市農業委員会委員の任命について」（議案第69号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "農業委員会委員の任期満了（令和8年7月19日）に伴う後任者の任命人事案。2026年6月1日に同意（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-17",
+      "level": "detailed",
+      "summary": "「小牧市農業委員会委員の任命について」（議案第70号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "農業委員会委員栗木光之輔氏の任期満了（令和8年7月19日）に伴い、後任者に同氏を任命する人事案。2026年6月1日に同意（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-18",
+      "level": "detailed",
+      "summary": "「小牧市農業委員会委員の任命について」（議案第71号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "農業委員会委員堀尾知子氏の任期満了（令和8年7月19日）に伴い、後任者に同氏を任命する人事案。2026年6月1日に同意（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-19",
+      "level": "detailed",
+      "summary": "「小牧市農業委員会委員の任命について」（議案第72号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "農業委員会委員山田貴史氏の任期満了（令和8年7月19日）に伴い、後任者に同氏を任命する人事案。2026年6月1日に同意（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
+    },
+    {
+      "bill_id": "komaki-r8-jun-20",
+      "level": "detailed",
+      "summary": "「小牧市農業委員会委員の任命について」（議案第73号）の詳しい版。公式の提出予定議案の概要に基づく。",
+      "body": "農業委員会委員山田利宏氏の任期満了（令和8年7月19日）に伴い、後任者に同氏を任命する人事案。2026年6月1日に同意（全員一致）。 公式資料（小牧市議会公式サイトの提出予定議案の概要PDF・提出議案一覧表）に基づきます。",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/r8nenndai2kaiteireikaigaiyou.pdf"
     }
   ],
   "general_questions": [
@@ -2228,9 +2368,9 @@
         "選挙のバリアフリーの推進について",
         "大規模災害への備えについて"
       ],
-      "answer_summary": null,
+      "answer_summary": "大規模災害への備え: 災害時受援計画（令和3年4月策定）に基づき多様な主体からの人的支援を受け入れる体制とし、図上訓練に受援プログラムを組み込む。応援職員の配置・引継ぎ調整や活動環境確保が課題。災害ボランティア支援センターは市と社会福祉協議会が連携して市民会館・市公民館に開設する。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 1
     },
     {
@@ -2241,9 +2381,9 @@
         "すい臓がんの対策について",
         "障がい者の支援について"
       ],
-      "answer_summary": null,
+      "answer_summary": "すい臓がんの対策: 特定健診結果や問診票からリスクを発見し精密検査へつなげるため、医師会や地域がん診療拠点病院等と連携し早期診断体制を調査・研究する。国のWEBセルフチェックへ市ホームページからアクセスできるよう進める。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 2
     },
     {
@@ -2254,9 +2394,9 @@
         "災害等の避難所への入浴設備設置について",
         "行政DX（デジタル・トランスフォーメーション）について"
       ],
-      "answer_summary": null,
+      "answer_summary": "災害等の避難所への入浴設備設置: 発災直後は体拭きシート等、長期化に応じてシャワー・仮設風呂や民間温浴施設活用・送迎支援を段階的に確保する想定。民間温浴施設との災害協定は送迎支援も併せ締結に向けて調整中。地域防災計画への反映は取組状況を踏まえ必要に応じて検討する。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 3
     },
     {
@@ -2268,9 +2408,9 @@
         "孤独・孤立対策推進法を踏まえた取組について",
         "我がまちのシンボル 小牧山城の整備について"
       ],
-      "answer_summary": null,
+      "answer_summary": "誰もが安心して暮らせる防犯対策の強化: 増加傾向は自転車盗（約7割が無施錠）と特殊詐欺（7月末時点で42件・被害額2億6千万円余）。鍵かけ・ツーロックの意識醸成と、学識経験者等による検討委員会での特殊詐欺対策検討を進める。小牧駅周辺の防犯カメラは警察署の意見も参考に取付位置を検討。防犯教育は登下校時の安全行動やセルフディフェンス講座等で実施。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 4
     },
     {
@@ -2280,9 +2420,9 @@
       "topics": [
         "自治体システム標準化の移行状況について"
       ],
-      "answer_summary": null,
+      "answer_summary": "自治体システム標準化の移行状況: 対象20業務中3業務が移行完了、6業務は令和8年9月中に移行予定。住民基本台帳・税等の11業務は先行自治体の不具合事例を受け安全・確実な移行を優先して当面見合わせ、時期はベンダーと協議中。遅れの要因は国の標準仕様書の度重なる改版とベンダーの技術者不足。市民サービスへの影響はなく、追加費用はベンダー側の責任で対応する。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 5
     },
     {
@@ -2292,9 +2432,9 @@
       "topics": [
         "中日ドラゴンズ2軍誘致を見据えたまちづくりについて"
       ],
-      "answer_summary": null,
+      "answer_summary": "中日ドラゴンズ2軍誘致を見据えたまちづくり: 交流人口拡大や東部地域活性化が期待され、応援署名約1万人等の賛同を得ている。候補地の総合運動場は球団の公募条件を備え、2次提案では陶小学校跡地等も活用する。「スポーツを生かした新たな交流拠点都市」を目指す。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 6
     },
     {
@@ -2304,9 +2444,9 @@
       "topics": [
         "北里地区の学校再編について"
       ],
-      "answer_summary": null,
+      "answer_summary": "北里地区の学校再編: 児童生徒数減少と施設老朽化（北里小・北里中は築60年以上、小木小は築50年以上）から、北里小・小木小・北里中の3校を1校に再編し北里小・北里中の敷地を活用した小中一貫校設立を前提に協議を進める。義務教育9年間を見通した連続性のある学びの充実を図る。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 7
     },
     {
@@ -2317,9 +2457,9 @@
         "障がいのある子どもと家族への支援体制について",
         "犯罪被害者等支援体制の強化について"
       ],
-      "answer_summary": null,
+      "answer_summary": "障がいのある子どもと家族への支援体制: あさひ学園や児童発達支援センター・事業所を含め「面的整備型」の体制構築を目指す。0〜2歳児保育料の独自無償化が児童発達支援に適用されない負担差については、親子通園でも無料のあさひ学園利用を促し、障がい児福祉サービスの自己負担半額の独自事業を継続する。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 8
     },
     {
@@ -2331,9 +2471,9 @@
         "マイナンバーカードを活用したデジタル市役所の推進について",
         "生成AI等を活用した庁内業務改革の推進について"
       ],
-      "answer_summary": null,
+      "answer_summary": "大規模地震後の被災建築物応急危険度判定: 登録判定士は令和8年3月末で126名（うち市職員74名）。濃尾地震再発生想定では約1万1千棟が全半壊し本市だけでは不足するため県へ支援要請する。職員講習案内や建築士会支部への案内等で判定士増加に努める。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 9
     },
     {
@@ -2344,9 +2484,9 @@
         "安心して小学校生活をスタートできる環境づくりについて",
         "子どもから大人へつなぐ むし歯予防について"
       ],
-      "answer_summary": null,
+      "answer_summary": "子どもから大人につなぐむし歯予防: 給食後の歯みがきやフッ化物洗口はむし歯予防に資する取組として各学校に推奨しているが、教職員の負担増に配慮し実施は各学校の実情を踏まえて対応することが適切とする。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 10
     },
     {
@@ -2357,9 +2497,9 @@
         "篠岡地区スクールバス運行管理業務委託における入札について",
         "小牧市東部の開発について"
       ],
-      "answer_summary": null,
+      "answer_summary": "小牧市東部開発: 小牧ハイウェイ企画駐車場開発への市有地売却は、用途制限等を定めているものの第三者への所有権移転は禁止しておらず問題ないとする。オアシス小牧への市有地売却の買戻し特約行使は現時点で述べることを差し控える。開発許可は関係法令を調整し県環境部局に支障がないことを確認して許可しており問題ないとする。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 11
     },
     {
@@ -2369,9 +2509,9 @@
       "topics": [
         "北里地区の学校再編について"
       ],
-      "answer_summary": null,
+      "answer_summary": "北里地区の学校再編: 新たな学校づくり推進計画に基づき小中一貫校設立を前提とする理由を説明。小木小を小規模校として残す選択肢は取らず、一定の学校規模が必要とする。スクールバスは一律基準ではなく地域実情を踏まえ総合的に判断。保護者・地域住民・児童生徒へのアンケートや意見交換会で意見を伺う。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 12
     },
     {
@@ -2381,9 +2521,9 @@
       "topics": [
         "登下校時の安全対策について"
       ],
-      "answer_summary": null,
+      "answer_summary": "登下校時の安全対策: 交通指導員（みどりのおばさん）制度は社会状況の変化を踏まえ平成13年度末に廃止。復活にとらわれず、みどり線・横断歩道カラー塗装等のハード面と交通安全教育・見守り活動支援等のソフト面を充実させる。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 13
     },
     {
@@ -2393,9 +2533,9 @@
       "topics": [
         "巾下地区の道路事業について"
       ],
-      "answer_summary": null,
+      "answer_summary": "巾下地区の道路事業: 一宮春日井線の未整備区間約1.6kmは県へ早期事業化を要望し、県が現地測量に着手予定。一宮舟津線は未整備区間の用地取得が完了し早期開通を目指す。市道廣田1号線の用地取得率は約76%。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 14
     },
     {
@@ -2405,9 +2545,9 @@
       "topics": [
         "小牧市民病院の病床数について"
       ],
-      "answer_summary": null,
+      "answer_summary": "小牧市民病院の病床数: 8W病棟46床の受入れ停止中で残り一般床412床が満床になった日は過去3年間なく、国事業にあわせて病床削減を申請する。地域医療への影響はないとする。感染症・災害時は協定や災害拠点病院として対応する。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 15
     },
     {
@@ -2418,9 +2558,9 @@
         "離婚後の共同親権を含む子どもの利益の確保について",
         "学校教育にかかる保護者負担について"
       ],
-      "answer_summary": null,
+      "answer_summary": "離婚後の共同親権を含む子どもの利益の確保: 本年4〜7月の協議離婚届で本市に本籍があり未成年の子がいる25件中、共同親権は6件。養育費強制執行の手数料等への最大2万5千円の助成を拡充し、親子交流支援事業費補助制度を創設した。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 16
     },
     {
@@ -2430,9 +2570,9 @@
       "topics": [
         "税金について（入湯税／宿泊税）"
       ],
-      "answer_summary": null,
+      "answer_summary": "税金（入湯税／宿泊税）: いずれも現時点で導入に向けた具体的な議論はしておらず、観光客数の推移や観光財源の需要等の状況を見守っていくとする。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 17
     },
     {
@@ -2443,9 +2583,9 @@
         "米野小学校建て替え工事期間中の児童の学校生活について",
         "小牧市民駅伝競走大会について"
       ],
-      "answer_summary": null,
+      "answer_summary": "米野小学校建替え工事期間中の児童の学校生活: 工事エリアと学校生活エリアの分離や安全な通行動線確保等で教育環境を維持。体育館や代替グラウンドとして城見公園を活用し、運動会はパークアリーナ小牧で実施予定。学校行事は場所・動線確保と実施方法・時期調整で円滑に実施する。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 18
     },
     {
@@ -2456,9 +2596,9 @@
         "（株）オアシス小牧について",
         "不登校児童生徒について"
       ],
-      "answer_summary": null,
+      "answer_summary": "不登校児童生徒: 令和7年度の不登校児童生徒数は小学校319人・中学校416人の計735人。「メタバースkomaki」はアバターで顔を出さず自宅から学習・交流・相談に参加できる仮想空間の居場所。利用拡大へ周知等を進め、申請時の本人来校が難しい場合は柔軟に対応、タブレット持ち帰り利用も可能。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 19
     },
     {
@@ -2468,9 +2608,9 @@
       "topics": [
         "（仮称）こまきこども若者財団の設立について"
       ],
-      "answer_summary": null,
+      "answer_summary": "（仮称）こまきこども若者財団の設立: こまきこども未来館の全館指定管理移行に当たり財団を設立し任意指定で指定管理者とすることで、未来館や（仮）こまき子ども・若者総合相談センターの運営等、縦割りを越えて子ども・若者を支援する。社会参画やひきこもりの若者への支援等も推進する。（議会だよりNo.216の一般質問掲載分から要約。他の質問項目の答弁要旨は同号未掲載）",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/20261101shigikaidayori216syuuseigo.pdf",
       "sort_order": 20
     },
     {
